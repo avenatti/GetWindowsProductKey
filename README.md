@@ -73,7 +73,7 @@ Compatibility ratings are based on implementation characteristics and have not b
 
 ## Quick Start
 
-**Windows 9x — Batch**
+**Windows 98/ME — Batch**
 
 ```bat
 GetVeryLegacyKey.bat
