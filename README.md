@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/banner-key.png" width="800" alt="PcapParser.py banner">
+  <img src="banner-key.png" width="800" alt="windows key grabber banner">
 </p>
 
 # Windows Product Key Retrieval
