@@ -1,5 +1,16 @@
 # Windows Product Key Retrieval
 
+---
+
+## Author & License
+
+**Bernard Avenatti**  
+LinkedIn: https://www.linkedin.com/in/avenatti/
+
+Provided under the **MIT License**. Copyright (c) 2022–2026 Bernard Avenatti.
+
+---
+
 ![Version](https://img.shields.io/badge/version-2.0-blue)
 ![Platform](https://img.shields.io/badge/Windows-95%20through%2011-0078D4)
 ![License](https://img.shields.io/badge/license-MIT-green)
