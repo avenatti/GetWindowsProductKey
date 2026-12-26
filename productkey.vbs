@@ -22,6 +22,50 @@
 ' OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 ' SOFTWARE.
 
+' #######################################################################################
+' Compatibility
+' #######################################################################################
+'
+' This legacy VBScript is designed to retrieve and decode Windows product keys
+' using the traditional DigitalProductId registry encoding mechanism.
+'
+' Expected Client Operating System Compatibility:
+'   - Windows 2000
+'   - Windows XP
+'   - Windows Vista
+'   - Windows 7
+'
+' Expected Server Operating System Compatibility:
+'   - Windows 2000 Server
+'   - Windows Server 2003
+'   - Windows Server 2008
+'   - Windows Server 2008 R2
+'
+' Limited or Unreliable Compatibility:
+'   - Windows 8
+'   - Windows 8.1
+'   - Windows 10
+'   - Windows 11
+'   - Windows Server 2012 and later
+'
+' Beginning with Windows 8, Microsoft introduced changes to product key encoding
+' and activation mechanisms. This script may execute successfully on newer
+' operating systems while returning inaccurate or generic product keys.
+'
+' Known Limitations:
+'   - Does not retrieve firmware-embedded OEM product keys.
+'   - Does not retrieve or validate digital licenses.
+'   - Does not verify Windows activation status.
+'   - Does not distinguish generic installation keys from purchased keys.
+'   - Requires Windows Script Host and access to the Windows registry.
+'   - VBScript is deprecated on modern Windows operating systems.
+'
+' Validation:
+'   Compatibility is based on the underlying implementation and has not been
+'   independently validated across all listed operating systems.
+'
+' #######################################################################################
+
 Set shell = CreateObject("WScript.Shell")
 
 MsgBox ConvertToKey(shell.RegRead("HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\DigitalProductId"))
