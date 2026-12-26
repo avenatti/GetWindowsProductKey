@@ -1,5 +1,11 @@
 # Windows Product Key Retrieval
 
+![Version](https://img.shields.io/badge/version-2.0-blue)
+![Platform](https://img.shields.io/badge/Windows-95%20through%2011-0078D4)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+A lightweight collection of Windows product key and licensing utilities spanning three generations of Windows operating systems. Originally developed in 2018, the project was expanded in 2026 to support historical and modern Windows licensing mechanisms.
+
 ---
 
 ## Author & License
@@ -10,12 +16,6 @@ LinkedIn: https://www.linkedin.com/in/avenatti/
 Provided under the **MIT License**. Copyright (c) 2022–2026 Bernard Avenatti.
 
 ---
-
-![Version](https://img.shields.io/badge/version-2.0-blue)
-![Platform](https://img.shields.io/badge/Windows-95%20through%2011-0078D4)
-![License](https://img.shields.io/badge/license-MIT-green)
-
-A lightweight collection of Windows product key and licensing utilities spanning three generations of Windows operating systems. Originally developed in 2018, the project was expanded in 2026 to support historical and modern Windows licensing mechanisms.
 
 ## Available Scripts
 
